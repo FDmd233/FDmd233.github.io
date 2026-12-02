@@ -27,6 +27,10 @@ A separate draft treats the stronger finite-window question for a balanced cycli
 
 Fix the rank and an irreducible component on which every semisimple representation has virtually abelian image. Over a single number field depending on the component, characters of actual determinant-one integral matrices are Zariski dense. This includes all components for a finitely generated virtually abelian group. [Theorem and proof](results/litt-7-virtually-abelian.md) · [Original question](https://www.problemsilike.com/7)
 
+## Problem 10. Minimum rank for triangularizable representations
+
+Let the genus be $g\ge2$ and allow any number of punctures. Among infinite-image triangularizable representations whose actual conjugacy class has finite mapping class group orbit, the minimum rank is $2g-1$. If all composition factors equal one finite character, the minimum is $2g+1$. The argument treats the mixed boundary cohomology directly. The unrestricted and semisimple minima are outside this calculation. [Construction, lower bound and prior work](results/litt-10-triangularizable.md) · [Original question](https://www.problemsilike.com/10)
+
 ## Problem 13. Exceptional convolution Tannaka groups
 
 Litt asks for a subvariety $X$ of an abelian variety whose intersection complex has a prescribed simple Tannaka group. Two preprints give constructions for two of the four requested types.
