@@ -48,62 +48,87 @@
       <h1>FDmd233</h1>
       <p class="subtitle">Mathematics notes, preprints, and Lean formalization projects.</p>
       <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a>
+        <a href="#litt">Litt problems and related geometry</a>
+        <a href="#curves">Curves and étale covers</a>
+        <a href="#discrete">Combinatorics and discrete geometry</a>
+        <a href="#lean">Lean 4 formalization</a>
         <a href="https://github.com/FDmd233">GitHub</a>
       </nav>
     </header>
 
-    <main>
-      <section id="about">
-        <h2>About</h2>
-        <p class="intro">
-          This page indexes selected mathematical projects and accompanying computational or formal verification material.
-        </p>
-      </section>
-
-      <section id="projects">
-        <h2>Selected projects</h2>
+    <main id="projects">
+      <section id="litt">
+        <h2>Litt problems and related geometry</h2>
         <ul class="paper-list">
           <li class="paper">
-            <p class="paper-title"><a href="https://github.com/FDmd233/lean4-math-showcase/tree/main/projects/erdos-906-sparse-fock">Erdős Problem 906: sparse Fock series</a></p>
-            <p class="meta">2026 · complex analysis · Lean 4</p>
-            <p class="summary">An explicit sparse Fock construction with quantitative localization of zeros of high derivatives and a formalized <em>p</em> = 3/2 theorem package.</p>
+            <p class="paper-title"><a href="https://github.com/FDmd233/litt-problem-1">Litt Problem 1 and Lam–Litt integrality</a></p>
+            <p class="summary">Liouvillian differential germs, a balanced cyclic family, and denominator obstructions for Painlevé II. The unrestricted problem remains open.</p>
           </li>
           <li class="paper">
-            <p class="paper-title"><a href="https://github.com/FDmd233/litt-problem-13-g2">A Realization of G2 for Litt Problem No. 13</a></p>
-            <p class="meta">2026 · algebraic geometry</p>
-            <p class="summary">A construction of a theta surface whose convolution Tannaka group is G<sub>2</sub> in its seven-dimensional representation.</p>
+            <p class="paper-title"><a href="https://github.com/FDmd233/litt-problem-13-g2">Litt Problem 13 · G₂</a></p>
+            <p class="summary">A theta surface in a Prym threefold realizes the seven-dimensional representation of G₂ as its convolution Tannaka representation.</p>
           </li>
           <li class="paper">
-            <p class="paper-title"><a href="https://github.com/FDmd233/litt-problem-13-f4">A Realization of F4 for Litt Problem No. 13</a></p>
-            <p class="meta">2026 · algebraic geometry</p>
-            <p class="summary">A realization of the simple group of type F<sub>4</sub> as a convolution Tannaka group arising from an integral surface in an abelian fourfold.</p>
+            <p class="paper-title"><a href="https://github.com/FDmd233/litt-problem-13-f4">Litt Problem 13 · F₄</a></p>
+            <p class="summary">An integral surface in an abelian fourfold realizes the 26-dimensional representation of F₄.</p>
           </li>
           <li class="paper">
-            <p class="paper-title"><a href="https://github.com/FDmd233/prill-raynaud-covers">Prill-Exceptional Étale Covers from Raynaud Bundles</a></p>
-            <p class="meta">2026 · algebraic geometry</p>
-            <p class="summary">Finite étale covers for which every fibre divisor moves in a pencil, constructed using Raynaud bundles and finite monodromy.</p>
+            <p class="paper-title"><a href="https://github.com/FDmd233/litt-blowup-automorphisms">Hessian discriminants and automorphisms of blow-ups</a></p>
+            <p class="summary">Descent of automorphisms for iterated blow-ups along smooth centres of codimension at least three.</p>
+          </li>
+        </ul>
+      </section>
+      <section id="curves">
+        <h2>Curves and étale covers</h2>
+        <ul class="paper-list">
+          <li class="paper">
+            <p class="paper-title"><a href="https://github.com/FDmd233/prill-raynaud-covers">Prill-exceptional covers from Raynaud bundles</a></p>
+            <p class="summary">A construction for every smooth projective complex curve of genus at least two.</p>
           </li>
           <li class="paper">
-            <p class="paper-title"><a href="https://github.com/FDmd233/multiplicative-area-potentials">Multiplicative Area Potentials for Edge-Point Assignments in Convex Polygons</a></p>
-            <p class="meta">2026 · discrete and computational geometry</p>
-            <p class="summary">A multiplicative potential proving termination of Bui's edge-point swap process, with capacitated and subdivision extensions.</p>
+            <p class="paper-title"><a href="https://github.com/FDmd233/theta-heisenberg-prill-note">Theta–Heisenberg untwisting and the genus-two Prill minimum</a></p>
+            <p class="summary">Five is the minimum degree attained on some genus-two curve. The note gives bounds of six to eight for the uniform minimum.</p>
           </li>
           <li class="paper">
-            <p class="paper-title"><a href="https://github.com/FDmd233/strengthened-szeged-wiener-conjecture">The Strengthened Szeged-Wiener Conjecture</a></p>
-            <p class="meta">2026 · graph theory</p>
-            <p class="summary">A proposed proof accompanied by an exact finite certificate; the repository states its verification status and scope explicitly.</p>
+            <p class="paper-title"><a href="/preprints/cycles-without-clumps/">Cycles without Clumps</a></p>
+            <p class="summary">OpenAI · Public preprint v0.5.1. A symmetric degree-25 étale correspondence in characteristic two with no nonempty finite geometric clump.</p>
+          </li>
+        </ul>
+      </section>
+      <section id="discrete">
+        <h2>Combinatorics and discrete geometry</h2>
+        <ul class="paper-list">
+          <li class="paper">
+            <p class="paper-title"><a href="https://github.com/FDmd233/multiplicative-area-potentials">Multiplicative area potentials for convex polygons</a></p>
+            <p class="summary">A potential function proves termination of Bui’s edge–point swaps.</p>
           </li>
           <li class="paper">
-            <p class="paper-title"><a href="/preprints/cycles-without-clumps/">Cycles without Clumps: A Coreless Étale Correspondence in Characteristic Two</a></p>
-            <p class="meta">2026 · algebraic geometry · graph theory · OpenAI · v0.5.1</p>
-            <p class="summary">A symmetric degree-25 étale correspondence in characteristic two. It is minimal, coreless and clump-free; its generic graph contains K5,5. Cyclic base changes give further K_n,m examples.</p>
+            <p class="paper-title"><a href="https://github.com/FDmd233/strengthened-szeged-wiener-conjecture">The strengthened Szeged–Wiener conjecture</a></p>
+            <p class="summary">A proposed proof with an exact finite certificate. Independent verification is pending.</p>
+          </li>
+          <li class="paper">
+            <p class="paper-title"><a href="https://github.com/FDmd233/catalan-lattice-path-classification">A Catalan classification of extremal even-intersecting lattice paths</a></p>
+            <p class="summary">Manuscript by OpenAI on the correspondence between extremal path families and noncrossing perfect matchings.</p>
+          </li>
+          <li class="paper">
+            <p class="paper-title"><a href="https://github.com/FDmd233/fibonacci-closed-factor-minima">Closed-factor minima in the Fibonacci word</a></p>
+            <p class="summary">Manuscript by OpenAI on minimum closed-factor counts and the closed-rich constant.</p>
+          </li>
+        </ul>
+      </section>
+      <section id="lean">
+        <h2>Lean 4 formalization</h2>
+        <ul class="paper-list">
+          <li class="paper">
+            <p class="paper-title"><a href="https://github.com/FDmd233/lean4-math-showcase">Lean 4 Math Showcase</a></p>
+            <p class="summary">Elementary analysis and inequalities, with separate projects for Affine–Prym linear algebra and sparse Fock series.</p>
+            <p><a href="https://github.com/FDmd233/lean4-math-showcase/tree/main/projects/affine-prym-formalization">Affine–Prym linear algebra</a> · <a href="https://github.com/FDmd233/lean4-math-showcase/tree/main/projects/erdos-906-sparse-fock">Erdős Problem 906 (p = 3/2)</a></p>
           </li>
         </ul>
       </section>
     </main>
 
-    <footer>Last updated: November 2026.</footer>
+    <footer>Last updated: December 2026.</footer>
   </div>
 </body>
 </html>
