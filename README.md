@@ -2,6 +2,8 @@
 
 [Research homepage](https://fdmd233.github.io/) · [GitHub profile](https://github.com/FDmd233)
 
+[**Partially solved**](PARTIALLY_SOLVED.md) — Scope and proof sources for Litt #1 and the G₂ and F₄ cases of Litt #13.
+
 ## Litt problems and related geometry
 
 - [Litt Problem 1 and Lam–Litt integrality](https://github.com/FDmd233/litt-problem-1) — Liouvillian differential germs, a balanced cyclic family, and denominator obstructions for Painlevé II. The unrestricted problem remains open.
@@ -11,7 +13,7 @@
 
 ## Curves and étale covers
 
-- [Prill-exceptional covers from Raynaud bundles](https://github.com/FDmd233/prill-raynaud-covers) — A construction for every smooth projective complex curve of genus at least two.
+- [Prill-exceptional covers from Raynaud bundles](https://github.com/FDmd233/prill-raynaud-covers) — A construction for every smooth projective complex curve of genus at least two. [Litt #14](https://www.problemsilike.com/14) is marked *Solved* on the problem site.
 - [Theta–Heisenberg untwisting and the genus-two Prill minimum](https://github.com/FDmd233/theta-heisenberg-prill-note) — Five is the minimum degree attained on some genus-two curve. The note gives bounds of six to eight for the uniform minimum.
 - [Cycles without Clumps](https://fdmd233.github.io/preprints/cycles-without-clumps/) — OpenAI · Public preprint v0.5.1. A symmetric degree-25 étale correspondence in characteristic two with no nonempty finite geometric clump.
 
