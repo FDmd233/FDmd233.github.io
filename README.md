@@ -18,7 +18,7 @@
 
 - [Prill-exceptional covers from Raynaud bundles](https://github.com/FDmd233/prill-raynaud-covers) — A construction for every smooth projective complex curve of genus at least two. [Litt #14](https://www.problemsilike.com/14) is marked *Solved* on the problem site.
 - [Theta–Heisenberg untwisting and the genus-two Prill minimum](https://github.com/FDmd233/theta-heisenberg-prill-note) — The absolute minimum on a special complex genus-two curve is five. The uniform minimum for all smooth complex genus-two curves is eight. [Positive-characteristic bounds](https://github.com/FDmd233/theta-heisenberg-prill-note/blob/main/verification/uniform-degree-eight/positive-characteristic.md). [Lower-bound argument and certificates](https://github.com/FDmd233/theta-heisenberg-prill-note/tree/main/verification/uniform-degree-eight).
-- [Cycles without Clumps](https://fdmd233.github.io/preprints/cycles-without-clumps/) — OpenAI · Public preprint v0.5.1. A symmetric degree-25 étale correspondence in characteristic two with no nonempty finite geometric clump.
+- [Cycles without Clumps](https://fdmd233.github.io/preprints/cycles-without-clumps/) — OpenAI · Research summary; full text not publicly available. A symmetric degree-25 étale correspondence in characteristic two with no nonempty finite geometric clump.
 
 ## Combinatorics and discrete geometry
 
