@@ -38,6 +38,8 @@ Litt asks for a subvariety $X$ of an abelian variety whose intersection complex 
 
 Both manuscripts identify the full convolution Tannaka pair. The finite Hessian computation checks one lemma in the second construction. The other requested types are $E_7$ and $E_8$. [Original question and discussion](https://www.problemsilike.com/13)
 
+[Principally polarized realizations](https://github.com/FDmd233/litt-problem-13-f4/tree/main/supplements/principal-isogeny). The supplement transfers the same full Tannaka pairs to principally polarized abelian varieties. The G₂ image is nonnormal and has numerical class three times the principal polarization; it is not a principal theta divisor.
+
 ## Problem 15. Propagation of geometric origin
 
 The archived research argument treats local systems on the total space of a smooth proper family with connected fibres over a smooth connected complex algebraic base. On the specified source fibre, the hypothesis is a tensor subquotient of first cohomology of abelian schemes after a finite étale cover of a dense open set. The argument propagates geometric origin to every target fibre, with no rank or tensor-weight bound in this class. Section L15-05o gives the proper-family extension of L15-05n. External review is pending. [Proof and dependencies, in Chinese](results/litt-15-abelian-tensor.zh.md) · [Original question](https://www.problemsilike.com/15)

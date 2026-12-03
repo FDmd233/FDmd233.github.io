@@ -10,7 +10,7 @@
 - [Litt Problem 7 · integral points on virtually abelian components](results/litt-7-virtually-abelian.md) — One number field suffices on each such component.
 - [Litt Problem 10 · triangularizable representations](results/litt-10-triangularizable.md) — Exact minimum rank among infinite-image triangularizable representations with a finite mapping class group orbit on actual conjugacy classes, for every genus at least two and any number of punctures.
 - [Litt Problem 13 · G₂](https://github.com/FDmd233/litt-problem-13-g2) — A theta surface in a Prym threefold realizes the seven-dimensional representation of G₂ as its convolution Tannaka representation.
-- [Litt Problem 13 · F₄](https://github.com/FDmd233/litt-problem-13-f4) — An integral surface in an abelian fourfold realizes the 26-dimensional representation of F₄.
+- [Litt Problem 13 · F₄](https://github.com/FDmd233/litt-problem-13-f4) — An integral surface in an abelian fourfold realizes the 26-dimensional representation of F₄. [G₂ and F₄ supplement: principally polarized realizations](https://github.com/FDmd233/litt-problem-13-f4/tree/main/supplements/principal-isogeny).
 - [Litt Problem 15 · abelian tensor origin](results/litt-15-abelian-tensor.zh.md) — Research argument for propagation from one specified fibre in a smooth proper family.
 - [Hessian discriminants and automorphisms of blow-ups](https://github.com/FDmd233/litt-blowup-automorphisms) — Descent of automorphisms for iterated blow-ups along smooth centres of codimension at least three.
 
