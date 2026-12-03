@@ -8,7 +8,7 @@
 
 - [Litt Problem 1 and Lam–Litt integrality](https://github.com/FDmd233/litt-problem-1) — Liouvillian differential germs, a balanced cyclic family, and denominator obstructions for Painlevé II. The unrestricted problem remains open.
 - [Litt Problem 7 · integral points on virtually abelian components](results/litt-7-virtually-abelian.md) — One number field suffices on each such component.
-- [Litt Problem 10 · triangularizable representations](results/litt-10-triangularizable.md) — Exact minimum rank for every genus at least two and any number of punctures.
+- [Litt Problem 10 · triangularizable representations](results/litt-10-triangularizable.md) — Exact minimum rank among infinite-image triangularizable representations with a finite mapping class group orbit on actual conjugacy classes, for every genus at least two and any number of punctures.
 - [Litt Problem 13 · G₂](https://github.com/FDmd233/litt-problem-13-g2) — A theta surface in a Prym threefold realizes the seven-dimensional representation of G₂ as its convolution Tannaka representation.
 - [Litt Problem 13 · F₄](https://github.com/FDmd233/litt-problem-13-f4) — An integral surface in an abelian fourfold realizes the 26-dimensional representation of F₄.
 - [Litt Problem 15 · abelian tensor origin](results/litt-15-abelian-tensor.zh.md) — Research argument for propagation from one specified fibre in a smooth proper family.
@@ -23,7 +23,7 @@
 ## Combinatorics and discrete geometry
 
 - [Multiplicative area potentials for convex polygons](https://github.com/FDmd233/multiplicative-area-potentials) — A potential function proves termination of Bui’s edge–point swaps.
-- [The strengthened Szeged–Wiener conjecture](https://github.com/FDmd233/strengthened-szeged-wiener-conjecture) — A proposed proof with an exact finite certificate. Independent verification is pending.
+- [The strengthened Szeged–Wiener conjecture](https://github.com/FDmd233/strengthened-szeged-wiener-conjecture) — A proposed proof with a finite certificate for the enumerated configurations. The MathDB problem remains open.
 - [A Catalan classification of extremal even-intersecting lattice paths](https://github.com/FDmd233/catalan-lattice-path-classification) — Manuscript by OpenAI on the correspondence between extremal path families and noncrossing perfect matchings.
 - [Closed-factor minima in the Fibonacci word](https://github.com/FDmd233/fibonacci-closed-factor-minima) — Manuscript by OpenAI on minimum closed-factor counts and the closed-rich constant.
 

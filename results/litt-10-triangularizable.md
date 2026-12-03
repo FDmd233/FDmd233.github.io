@@ -12,9 +12,11 @@ These are the restricted minima in §4 of the project's 22 October 2026 research
 ## Attaining the bounds
 
 For a closed surface, choose a nontrivial quadratic character $\chi$. Then $H^1(\Sigma_g,\mathbb C_\chi)$ has dimension $d=2g-2$. Choose representatives for a basis of cocycles and assemble them as a column $u$. The block matrices
-$$
+
+```math
 \rho(\gamma)=\begin{pmatrix}\chi(\gamma)I_d&u(\gamma)\\0&1\end{pmatrix}
-$$
+```
+
 multiply by the cocycle identity. The extension is nonsplit and therefore has infinite image in characteristic zero. The stabilizer of $\chi$ acts by changing the cohomology basis and adding coboundaries, both effected by conjugation. This stabilizer has finite index. Filling the punctures gives the same upper bound for every $n$. For the second row take the ordinary abelianization vector in place of $u$ and trivial diagonal action. Its dimension is $2g$, giving rank $2g+1$; a twist by the specified finite character preserves the conclusions.
 
 ## Why punctures do not lower the minimum

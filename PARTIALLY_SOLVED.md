@@ -6,9 +6,9 @@ This index records the cases for which the project manuscripts give an answer to
 
 **Zero-initial Painlevé II.** For each rational parameter $A$, let $y_A$ be the unique power series satisfying
 
-$$
+```math
 y_A''=2y_A^3+t y_A+A,\qquad y_A(0)=y_A'(0)=0.
-$$
+```
 
 The manuscript gives the following classification.
 
